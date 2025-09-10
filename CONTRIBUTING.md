@@ -5,7 +5,7 @@
 
 ## 🧾 Reglas generales
 
-- Usá nombres claros para tus ramas:
+- Usá nombres claros para tus branchs:
   - `feature/login-form`
   - `bugfix/redirect-verify`
 - Usá `develop` como base para nuevas features.
